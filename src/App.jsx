@@ -53,11 +53,88 @@ function AnimatedNumber({ value, suffix = '' }) {
 const timelineData = [
   {
     type: 'phase', id: 'f1', number: '01',
-    title: 'Fundacao Estrategica',
-    subtitle: 'Onde 99% erram. Sem isso, seu clone posta no vacuo.'
+    title: 'Ponto de Partida',
+    subtitle: 'Entenda o sistema antes de apertar qualquer botao.'
   },
   {
     type: 'module', id: 'm1',
+    title: 'Mapa da Maquina',
+    description: 'O guia inicial. Entenda como tudo funciona antes de comecar.',
+    deliverable: 'Visao clara do caminho e mentalidade certa para comecar.',
+    icon: <Map size={28} />,
+    lessons: [
+      { title: "Comece Por aqui", desc: "A introducao essencial — como navegar a trilha e extrair o maximo.", type: "teorica" },
+      { title: "A pergunta que esta na sua cabeca", desc: "Respondendo a duvida que todo mundo tem antes de comecar.", type: "teorica" }
+    ]
+  },
+  {
+    type: 'module', id: 'm2',
+    title: 'O Clone Perfeito',
+    description: 'Clonagem de voz e avatar. Da gravacao ao video completo em 10 minutos.',
+    deliverable: 'Voz clonada, avatar construido e video completo pronto.',
+    icon: <Mic size={28} />,
+    lessons: [
+      { title: "Como o sistema de Clonagem Funciona", desc: "Entenda a logica por tras da clonagem antes de executar.", type: "teorica" },
+      { title: "Escolha um formato e repita", desc: "O segredo e consistencia — escolha um formato e domine.", type: "teorica" },
+      { title: "Como fazer a melhor gravacao", desc: "Qualidade do audio e video base para uma clonagem perfeita.", type: "pratica" },
+      { title: "Como clonar voz", desc: "Passo a passo completo de clonagem de voz.", type: "pratica" },
+      { title: "Como clonar sua voz gratuitamente", desc: "Alternativa 100% gratuita para clonar sua voz.", type: "pratica", freeTool: true },
+      { title: "Hack para sua voz ficar mais limpa", desc: "Tecnica para melhorar drasticamente a qualidade da voz clonada.", type: "pratica", freeTool: true },
+      { title: "Colocando seu clone em diferentes cenarios", desc: "Seu clone em qualquer lugar — escritorio, rua, estudio.", type: "pratica" },
+      { title: "Gerador automatico de cenarios", desc: "Roube qualquer cenario da internet e use no seu clone.", type: "pratica", freeTool: true },
+      { title: "Video completo com clone do inicio ao fim em 10 minutos", desc: "Processo completo — do zero ao video final em 10 min.", type: "pratica" },
+      { title: "Como simplesmente virar qualquer pessoa (Freepik)", desc: "Transforme-se em qualquer pessoa usando Freepik.", type: "pratica" },
+      { title: "Como virar qualquer pessoa Kling", desc: "Mesmo resultado usando Kling — alternativa poderosa.", type: "pratica" }
+    ]
+  },
+  {
+    type: 'phase', id: 'f2', number: '02',
+    title: 'Construcao do Influencer',
+    subtitle: 'Rosto, corpo, expressoes, roupas, animacoes — tudo do zero com ferramentas gratuitas.'
+  },
+  {
+    type: 'module', id: 'm3',
+    title: 'Influencer de IA do Zero',
+    description: 'O coracao da jornada. 16 aulas praticas cobrindo cada detalhe da geracao visual.',
+    deliverable: 'Influencer completo — rosto, corpo, expressoes, roupas, animacoes e voz.',
+    icon: <Cpu size={28} />,
+    lessons: [
+      { title: "Introducao", desc: "Visao geral do modulo e o que voce vai construir.", type: "teorica" },
+      { title: "Siga a Ordem", desc: "Por que a sequencia importa — pular passos gera retrabalho.", type: "teorica" },
+      { title: "Agente exclusivo Max", desc: "Seu assistente de IA dedicado para todo o processo.", type: "pratica", freeTool: true },
+      { title: "Ferramentas pagas", desc: "Opcoes premium para quem quer investir — nao obrigatorias.", type: "teorica" },
+      { title: "Ferramentas gratuitas", desc: "Todas as ferramentas free configuradas e prontas para usar.", type: "pratica", freeTool: true },
+      { title: "Criando Rosto", desc: "Mesmo prompt, mesmo resultado, toda vez.", type: "pratica", freeTool: true },
+      { title: "Criando Corpo", desc: "Corpo completo mantendo proporcoes e identidade coerente.", type: "pratica", freeTool: true },
+      { title: "Observacao corpo", desc: "Detalhes que separam corpo realista de artificial.", type: "teorica" },
+      { title: "Expressoes & Moods", desc: "Variacoes de expressao — alegria, seriedade, surpresa, autoridade.", type: "pratica", freeTool: true },
+      { title: "Angulos & Poses", desc: "Diferentes angulos e poses mantendo identidade. Essencial.", type: "pratica", freeTool: true },
+      { title: "Textura & Resolucao", desc: "Aumentar qualidade e realismo. O detalhe que engana o olho.", type: "pratica", freeTool: true },
+      { title: "Produtos na mao", desc: "Colocar produtos reais nas maos — publi, review, conteudo.", type: "pratica", freeTool: true },
+      { title: "Criando Roupas", desc: "Looks diferentes sem perder consistencia.", type: "pratica", freeTool: true },
+      { title: "Google VEO 3.1", desc: "Videos com qualidade cinematografica — gratuito.", type: "pratica", freeTool: true },
+      { title: "Animando Cenas", desc: "Imagens estaticas viram cenas animadas com vida.", type: "pratica", freeTool: true },
+      { title: "Voz consistente", desc: "Tom, ritmo e emocao sob controle em todo conteudo.", type: "pratica", freeTool: true }
+    ]
+  },
+  {
+    type: 'module', id: 'm4',
+    title: 'Fotografias de IA',
+    description: 'Fotos profissionais sem gastar com fotografo ou estudio.',
+    deliverable: 'Foto de perfil e fotos de produto nivel estudio.',
+    icon: <Gift size={28} />,
+    lessons: [
+      { title: "Foto de perfil", desc: "Iluminacao, enquadramento e acabamento de estudio via IA.", type: "pratica", freeTool: true },
+      { title: "Foto de produto", desc: "Fundo limpo, iluminacao perfeita — pronto para vender.", type: "pratica", freeTool: true }
+    ]
+  },
+  {
+    type: 'phase', id: 'f3', number: '03',
+    title: 'Estrategia & Conteudo',
+    subtitle: 'Clone pronto. Agora vamos dominar algoritmo, persona e roteiros virais.'
+  },
+  {
+    type: 'module', id: 'm5',
     title: 'A Economia da Atencao',
     description: 'Entenda as regras do jogo. Como o algoritmo decide quem aparece e como engenheirar um viral.',
     deliverable: 'Metodo para analisar qualquer viral e replicar a logica por tras dele.',
@@ -66,12 +143,12 @@ const timelineData = [
       { title: "A economia da atencao", desc: "Como a atencao virou a moeda mais valiosa da internet.", type: "teorica" },
       { title: "Como o algoritmo classifica voce", desc: "O que o algoritmo realmente avalia e como ser empurrado, nao enterrado.", type: "teorica" },
       { title: "O ciclo de distribuicao", desc: "A jornada de um conteudo desde o post ate viralizar.", type: "teorica" },
-      { title: "Metricas que importam (e as lixo)", desc: "Quais numeros olhar, quais ignorar. Decisoes reais, nao vaidade.", type: "pratica" },
+      { title: "Metricas que importam (e as que sao lixo)", desc: "Quais numeros olhar, quais ignorar. Decisoes reais, nao vaidade.", type: "pratica" },
       { title: "Engenharia reversa de virais", desc: "Desmontar qualquer viral peca por peca e extrair o modelo replicavel.", type: "pratica", freeTool: true }
     ]
   },
   {
-    type: 'module', id: 'm2',
+    type: 'module', id: 'm6',
     title: 'Arquitetura de Persona',
     description: 'O DNA do seu influencer. A diferenca entre um avatar generico e um que vende.',
     deliverable: 'Briefing completo da persona — posicionamento, voz, linguagem e universo de conteudo.',
@@ -84,65 +161,25 @@ const timelineData = [
     ]
   },
   {
-    type: 'phase', id: 'f2', number: '02',
-    title: 'Construcao do Clone',
-    subtitle: 'A magica acontece: seu influencer ganha rosto, corpo, voz e movimento.'
-  },
-  {
-    type: 'module', id: 'm3',
-    title: 'A Alma do Clone',
-    description: 'Clonagem de voz e avatar usando as melhores opcoes do mercado.',
-    deliverable: 'Voz clonada e avatar base construido, pronto para refinar.',
-    icon: <Mic size={28} />,
-    lessons: [
-      { title: "Clonagem de audio do zero", desc: "Passo a passo para clonar voz com ferramentas gratuitas.", type: "pratica", freeTool: true },
-      { title: "Construindo Clone com HeyGen", desc: "Avatar com lip sync realista. Processo completo e alternativas free.", type: "pratica", freeTool: true },
-      { title: "Case: Charles do Bronx e Mr Bin", desc: "Case real — da ideia a execucao, com ferramentas e prompts usados.", type: "pratica" }
-    ]
-  },
-  {
-    type: 'module', id: 'm4',
-    title: 'Influencer de IA do Zero',
-    description: 'O coracao da jornada. 16 aulas praticas cobrindo cada detalhe da geracao visual.',
-    deliverable: 'Influencer completo — rosto, corpo, expressoes, roupas, animacoes e voz.',
-    icon: <Cpu size={28} />,
-    lessons: [
-      { title: "Siga a Ordem & Mentalidade", desc: "Por que a sequencia importa — pular passos gera retrabalho.", type: "teorica" },
-      { title: "Agente exclusivo Max", desc: "Seu assistente de IA dedicado para todo o processo.", type: "pratica", freeTool: true },
-      { title: "Setup: Ferramentas gratuitas", desc: "Todas as ferramentas free configuradas e prontas para usar.", type: "pratica", freeTool: true },
-      { title: "Criando Rosto Consistente", desc: "Mesmo prompt, mesmo resultado, toda vez.", type: "pratica", freeTool: true },
-      { title: "Criando Corpo Proporcional", desc: "Corpo completo mantendo proporcoes e identidade coerente.", type: "pratica", freeTool: true },
-      { title: "Observacao Corpo", desc: "Detalhes que separam corpo realista de artificial.", type: "teorica" },
-      { title: "Expressoes & Moods", desc: "Variacoes de expressao — alegria, seriedade, surpresa, autoridade.", type: "pratica", freeTool: true },
-      { title: "Angulos & Poses", desc: "Diferentes angulos e poses mantendo identidade. Essencial.", type: "pratica", freeTool: true },
-      { title: "Textura & Resolucao", desc: "Aumentar qualidade e realismo. O detalhe que engana o olho.", type: "pratica", freeTool: true },
-      { title: "Produtos na mao", desc: "Colocar produtos reais nas maos — publi, review, conteudo.", type: "pratica", freeTool: true },
-      { title: "Criando Roupas", desc: "Looks diferentes sem perder consistencia.", type: "pratica", freeTool: true },
-      { title: "Google VEO 3.1", desc: "Videos com qualidade cinematografica — gratuito.", type: "pratica", freeTool: true },
-      { title: "Animando Cenas", desc: "Imagens estaticas viram cenas animadas com vida.", type: "pratica", freeTool: true },
-      { title: "Voz consistente", desc: "Tom, ritmo e emocao sob controle em todo conteudo.", type: "pratica", freeTool: true }
-    ]
-  },
-  {
-    type: 'phase', id: 'f3', number: '03',
-    title: 'Conteudo & Distribuicao',
-    subtitle: 'Clone na mao. Agora vamos produzir, postar e dominar os algoritmos.'
-  },
-  {
-    type: 'module', id: 'm5',
+    type: 'module', id: 'm7',
     title: 'Roteiros Virais',
     description: 'Scripts que prendem e convertem desde os primeiros 3 segundos.',
     deliverable: 'Processo replicavel de roteiros e banco de hooks magneticos.',
     icon: <BookOpen size={28} />,
     lessons: [
-      { title: "Meu processo de criacao", desc: "Fluxo completo de roteiro — da pesquisa ao script final. Com metodo.", type: "pratica" },
+      { title: "Meu processo de criacao/Clonagem", desc: "Fluxo completo de roteiro — da pesquisa ao script final. Com metodo.", type: "pratica" },
       { title: "Banco de hooks magneticos", desc: "Biblioteca de aberturas testadas. Copie, adapte e use.", type: "pratica", freeTool: true }
     ]
   },
   {
-    type: 'module', id: 'm6',
+    type: 'phase', id: 'f4', number: '04',
+    title: 'Producao & Monetizacao',
+    subtitle: 'Formatos virais, edicao e como transformar tudo isso em dinheiro.'
+  },
+  {
+    type: 'module', id: 'm8',
     title: '10 Modelos Virais',
-    description: 'Formatos prontos e validados para voce apenas replicar e viralizar.',
+    description: 'Tutorial mao na massa de como fazer cada formato. Formatos prontos e validados para replicar.',
     deliverable: '10 modelos de video prontos para produzir, adaptaveis ao seu nicho.',
     icon: <Video size={28} />,
     lessons: [
@@ -159,7 +196,7 @@ const timelineData = [
     ]
   },
   {
-    type: 'module', id: 'm7',
+    type: 'module', id: 'm9',
     title: 'Edicao Elementar',
     description: 'O toque de mestre que faz seu conteudo parecer de agencia.',
     deliverable: 'Em breve.',
@@ -171,47 +208,41 @@ const timelineData = [
     ]
   },
   {
-    type: 'phase', id: 'f4', number: '04',
-    title: 'Aceleradores & Monetizacao',
-    subtitle: 'A verdadeira vantagem desleal. Automacao e dinheiro no bolso.'
-  },
-  {
-    type: 'module', id: 'm8',
-    title: 'Bonus: 6 Funcionarios de IA',
+    type: 'module', id: 'm10',
+    title: 'BONUS: Funcionarios de IA',
     description: 'Agentes especializados que executam tarefas chatas por voce. Sua equipe automatizada.',
     deliverable: '6 agentes de IA configurados e funcionando no seu fluxo.',
     icon: <Zap size={28} />,
     isBonus: true,
     lessons: [
-      { title: "Agente 01: O Pesquisador", desc: "Pesquisa automatizada de tendencias e referencias.", type: "pratica", freeTool: true, exclusive: true },
-      { title: "Agente 02: O Roteirista Auxiliar", desc: "Rascunhos de roteiro gerados sob demanda.", type: "pratica", freeTool: true, exclusive: true },
-      { title: "Agente 03: O Diretor de Arte", desc: "Direcao visual automatizada para suas geracoes.", type: "pratica", freeTool: true, exclusive: true },
-      { title: "Agente 04: O Revisor", desc: "Revisao e polimento automatico de conteudo.", type: "pratica", freeTool: true, exclusive: true },
-      { title: "Agente 05: O Copywriter", desc: "Copys para legendas, CTAs e descricoes.", type: "pratica", freeTool: true, exclusive: true },
-      { title: "Agente 06: O Analista", desc: "Analise de metricas e sugestoes de otimizacao.", type: "pratica", freeTool: true, exclusive: true }
+      { title: "Funcionario 01", desc: "Primeiro agente de IA do seu time automatizado.", type: "pratica", freeTool: true, exclusive: true },
+      { title: "Funcionario 02", desc: "Segundo agente — mais uma tarefa no piloto automatico.", type: "pratica", freeTool: true, exclusive: true },
+      { title: "Funcionario 03", desc: "Terceiro agente especializado para o seu fluxo.", type: "pratica", freeTool: true, exclusive: true },
+      { title: "Funcionario 04", desc: "Quarto agente — acelere ainda mais sua producao.", type: "pratica", freeTool: true, exclusive: true },
+      { title: "Funcionario 05", desc: "Quinto agente de IA trabalhando por voce.", type: "pratica", freeTool: true, exclusive: true },
+      { title: "Funcionario 06", desc: "Sexto agente — equipe completa e operando.", type: "pratica", freeTool: true, exclusive: true }
     ]
   },
   {
-    type: 'module', id: 'm9',
-    title: 'Bonus: Fotografias de IA',
-    description: 'Fotos profissionais sem gastar com fotografo ou estudio.',
-    deliverable: 'Foto de perfil e fotos de produto nivel estudio.',
-    icon: <Gift size={28} />,
-    isBonus: true,
-    lessons: [
-      { title: "Foto de perfil nivel estudio", desc: "Iluminacao, enquadramento e acabamento de estudio via IA.", type: "pratica", freeTool: true },
-      { title: "Foto de produto para E-commerce", desc: "Fundo limpo, iluminacao perfeita — pronto para vender.", type: "pratica", freeTool: true }
-    ]
-  },
-  {
-    type: 'module', id: 'm10',
-    title: 'O Tesouro: Monetizacao',
-    description: 'Onde a brincadeira vira negocio. Como lucrar com tudo que voce criou.',
+    type: 'module', id: 'm11',
+    title: 'Recupere seu Investimento',
+    description: 'Onde a brincadeira vira negocio. Como lucrar com clones e influencers.',
     deliverable: 'Modelos de receita comprovados e plano para comecar a faturar.',
     icon: <Target size={28} />,
     isTreasury: true,
     lessons: [
-      { title: "Modelos de Receita Comprovados", desc: "Quem ja ganha, como, e o caminho mais rapido pra voce comecar.", type: "pratica" }
+      { title: "Como ganhar dinheiro com clones e influencers", desc: "Quem ja ganha, como, e o caminho mais rapido pra voce comecar.", type: "pratica" }
+    ]
+  },
+  {
+    type: 'module', id: 'm12',
+    title: 'EU FACO POR VOCE',
+    description: 'Nao quer fazer sozinho? A gente faz pra voce.',
+    deliverable: 'Servico completo de criacao de clones sob demanda.',
+    icon: <Crown size={28} />,
+    isTreasury: true,
+    lessons: [
+      { title: "Se quiser que eu faca seus clones, assista essa aula", desc: "Entenda como funciona o servico e como contratar.", type: "teorica" }
     ]
   }
 ];
@@ -413,7 +444,7 @@ function ModuleCard({ item, isOpen, isHovered, onToggle, onHover, onLeave, activ
 
 // --- MAIN APP ---
 export default function App() {
-  const [openModules, setOpenModules] = useState(['m4']);
+  const [openModules, setOpenModules] = useState(['m3']);
   const [hoveredNode, setHoveredNode] = useState(null);
   const [activeTrail, setActiveTrail] = useState('full');
   const [scrollProgress, setScrollProgress] = useState(0);
@@ -435,24 +466,24 @@ export default function App() {
   const handleTrailSwitch = (trail) => {
     setActiveTrail(trail);
     if (trail === 'impatient') {
-      setOpenModules(['m4', 'm9', 'm8']);
+      setOpenModules(['m3', 'm4', 'm10']);
       setTimeout(() => window.scrollTo({ top: window.innerHeight * 0.85, behavior: 'smooth' }), 100);
     } else {
-      setOpenModules(['m4']);
+      setOpenModules(['m3']);
     }
   };
 
+  const m3 = timelineData.find(i => i.id === 'm3');
   const m4 = timelineData.find(i => i.id === 'm4');
-  const m9 = timelineData.find(i => i.id === 'm9');
-  const m8 = timelineData.find(i => i.id === 'm8');
+  const m10 = timelineData.find(i => i.id === 'm10');
 
   const impatientTimeline = [
     {
       type: 'phase', id: 'imp_f1', number: '',
       title: 'Trilha do Impaciente',
-      subtitle: 'Sem teoria. Crie o clone, tire fotos nivel estudio e ligue sua equipe de IA.'
+      subtitle: 'Sem teoria. Crie o influencer, tire fotos e ligue sua equipe de IA.'
     },
-    m4, m9, m8
+    m3, m4, m10
   ];
 
   const currentTimeline = activeTrail === 'full' ? timelineData : impatientTimeline;
@@ -499,7 +530,7 @@ export default function App() {
         {/* Stats */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-3 max-w-3xl w-full mb-10">
           {[
-            { v: '10', l: 'Modulos', color: 'text-white' },
+            { v: '12', l: 'Modulos', color: 'text-white' },
             { v: String(totalLessons), l: 'Aulas', color: 'text-white' },
             { v: String(Math.round((practicalLessons / totalLessons) * 100)), s: '%', l: 'Pratica Pura', color: 'text-orange-400', border: 'border-orange-500/15' },
             { v: String(freeToolLessons), s: '+', l: 'Ferramentas Free', color: 'text-emerald-400', border: 'border-emerald-500/15', glow: true }
